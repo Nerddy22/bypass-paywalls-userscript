@@ -105,6 +105,7 @@ You can add it quick to tampermonkey via this link: [Add to Tampermonkey](https:
 [New Zealand Herald](https://www.nzherald.co.nz)\
 [Orange County Register](https://www.ocregister.com)\
 [Orlando Sentinel](https://www.orlandosentinel.com)\
+[OlharDigital](https://olhardigital.com.br/)\
 [PZC](https://www.pzc.nl)\
 [Palo Alto Online](https://www.paloaltoonline.com)\
 [Parool](https://www.parool.nl)\
